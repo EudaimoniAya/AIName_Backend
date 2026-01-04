@@ -1,0 +1,9 @@
+# 忽略整个 .obsidian 目录
+.obsidian/
+
+.env
+alembic.ini
+alembic/
+__pycache__/
+.idea/
+test_main.http
